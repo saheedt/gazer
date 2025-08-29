@@ -1,0 +1,41 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  padding: var(--spacing-lg) 0;
+  border-top: 1px solid var(--color-border);
+  margin-top: var(--spacing-xl);
+
+  @include mobile-l-only {
+    flex-direction: column;
+    gap: var(--spacing-md);
+    text-align: center;
+  }
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-sm);
+
+  @include mobile-l-only {
+    align-items: center;
+  }
+}
+
+.range {
+  font-weight: 500;
+  color: var(--color-text-primary);
+}
+
+.page {
+  font-size: var(--font-size-xs);
+}
+
+.controls {
+  display: flex;
+  gap: var(--spacing-sm);
+}

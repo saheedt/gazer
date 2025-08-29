@@ -1,0 +1,32 @@
+.multiToggle {
+  display: inline-flex;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-xs);
+  gap: var(--spacing-xs);
+  transition: all var(--transition-fast);
+
+  &.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+.option {
+  // Override Button component styles for toggle-specific appearance
+  border-radius: var(--radius-md) !important;
+  color: var(--color-text-secondary) !important;
+  background: transparent !important;
+
+  &.active {
+    color: var(--color-accent) !important;
+    background-color: var(--color-background) !important;
+    box-shadow: var(--shadow-sm) !important;
+  }
+
+  &:hover:not(.active):not(:disabled) {
+    color: var(--color-text-primary) !important;
+    background-color: var(--color-surface-hover) !important;
+  }
+}

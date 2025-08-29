@@ -1,0 +1,89 @@
+@function get-language-color($language) {
+  $color-map: (
+    'javascript': var(--language-javascript),
+    'typescript': var(--language-typescript),
+    'python': var(--language-python),
+    'java': var(--language-java),
+    'go': var(--language-go),
+    'rust': var(--language-rust),
+    'c++': var(--language-cpp),
+    'cpp': var(--language-cpp),
+    'c#': var(--language-csharp),
+    'csharp': var(--language-csharp),
+    'php': var(--language-php),
+    'ruby': var(--language-ruby),
+    'swift': var(--language-swift),
+    'kotlin': var(--language-kotlin),
+    'dart': var(--language-dart),
+    'scala': var(--language-scala),
+    'objective-c': var(--language-objective-c),
+    'f#': var(--language-fsharp),
+    'fsharp': var(--language-fsharp),
+    'visual basic': var(--language-visual-basic),
+  );
+
+  @return map-get($color-map, $language) or var(--language-default);
+}
+
+// Mixin to apply language color to an element
+@mixin language-color($language, $property: background-color) {
+  #{$property}: get-language-color($language);
+}
+
+// Mixin to generate all language color classes
+@mixin generate-language-colors(
+  $prefix: 'language',
+  $property: background-color
+) {
+  &[data-language='javascript'] {
+    #{$property}: var(--language-javascript);
+  }
+  &[data-language='typescript'] {
+    #{$property}: var(--language-typescript);
+  }
+  &[data-language='python'] {
+    #{$property}: var(--language-python);
+  }
+  &[data-language='java'] {
+    #{$property}: var(--language-java);
+  }
+  &[data-language='go'] {
+    #{$property}: var(--language-go);
+  }
+  &[data-language='rust'] {
+    #{$property}: var(--language-rust);
+  }
+  &[data-language='c++'] {
+    #{$property}: var(--language-cpp);
+  }
+  &[data-language='c#'] {
+    #{$property}: var(--language-csharp);
+  }
+  &[data-language='php'] {
+    #{$property}: var(--language-php);
+  }
+  &[data-language='ruby'] {
+    #{$property}: var(--language-ruby);
+  }
+  &[data-language='swift'] {
+    #{$property}: var(--language-swift);
+  }
+  &[data-language='kotlin'] {
+    #{$property}: var(--language-kotlin);
+  }
+  &[data-language='dart'] {
+    #{$property}: var(--language-dart);
+  }
+  &[data-language='scala'] {
+    #{$property}: var(--language-scala);
+  }
+  &[data-language='objective-c'] {
+    #{$property}: var(--language-objective-c);
+  }
+  &[data-language='f#'] {
+    #{$property}: var(--language-fsharp);
+  }
+  &[data-language='visual basic'] {
+    #{$property}: var(--language-visual-basic);
+  }
+}

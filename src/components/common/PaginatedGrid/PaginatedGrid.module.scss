@@ -1,0 +1,17 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--spacing-lg);
+
+  @include mobile-l-up {
+    grid-template-columns: 1fr;
+  }
+
+  @include tablet-up {
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  }
+
+  @include desktop-up {
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  }
+}

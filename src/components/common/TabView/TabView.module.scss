@@ -1,0 +1,58 @@
+.tabView {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.tabList {
+  display: flex;
+  justify-content: center;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xs);
+  gap: var(--spacing-xs);
+}
+
+.tab {
+  border-radius: var(--radius-lg) !important;
+  color: var(--color-text-secondary) !important;
+  background: transparent !important;
+
+  &.active {
+    color: var(--color-accent) !important;
+    background-color: var(--color-background) !important;
+    box-shadow: var(--shadow-sm) !important;
+  }
+
+  &:hover:not(.active) {
+    color: var(--color-text-primary) !important;
+    background-color: var(--color-surface-hover) !important;
+  }
+
+  @include mobile-l-only {
+    gap: var(--spacing-xs);
+    font-size: var(--font-size-sm);
+  }
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.label {
+  display: flex;
+  align-items: center;
+}
+
+.badge {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.tabPanel {
+  min-height: 400px;
+}
