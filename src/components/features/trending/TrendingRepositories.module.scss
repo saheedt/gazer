@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+}
+
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-md);
+
+  @include desktop-up {
+    width: auto;
+    max-width: 200px;
+  }
+}
+
+.content {
+  scroll-margin-top: -var(--spacing-xl);
+}
